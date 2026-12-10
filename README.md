@@ -4,6 +4,16 @@
   Regenerate: npm run generate
 -->
 
+# Dicionário de Programação com IA
+
+Este é um fork do [AI Coding Dictionary, de Matt Pocock](https://github.com/mattpocock/dictionary-of-ai-coding), criado para preparar uma versão em português brasileiro sobre os termos usados na programação com IA.
+
+**Situação:** o conteúdo abaixo ainda está em inglês; a tradução para português brasileiro está em preparação. A autorização para publicar e manter a tradução foi solicitada ao autor na [issue #35](https://github.com/mattpocock/dictionary-of-ai-coding/issues/35).
+
+Para identificar mudanças no projeto original, consulte as [instruções de atualização](ferramentas/ATUALIZACAO.md).
+
+---
+
 <p>
   <a href="https://www.aihero.dev/ai-coding-dictionary">
     <picture>
